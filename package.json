@@ -1,0 +1,8 @@
+{
+  "name": "solana-landing-lab",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "bs58": "^6.0.0"
+  }
+}
